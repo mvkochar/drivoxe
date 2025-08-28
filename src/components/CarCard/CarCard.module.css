@@ -1,0 +1,69 @@
+.car_card {
+    width: 280px;
+    height: 406px;
+    padding: 12px 12px 24px;
+    background-color: rgba(34, 34, 34, 0.03);
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.car_card_title {
+    font-size: 24px;
+    color: #222222;
+}
+
+.car_card_bottom {
+    display: flex;
+    justify-content: space-between;
+
+    dl {
+        dt {
+            font-weight: 600;
+            font-size: 16px;
+            color: rgba(34, 34, 34, .5);
+        }
+
+        dd {
+            margin-top: 7px;
+            font-weight: 700;
+            font-size: 24px;
+            color: #222222;
+        }
+    }
+}
+
+.car_card_rent {
+    display: block;
+    width: 95px;
+    height: fit-content;
+    align-self: flex-end;
+    padding-top: 10.5px;
+    padding-bottom: 10.5px;
+    background-color: #FD3B3B;
+    border-radius: 32px;
+    font-weight: 700;
+    font-size: 16px;
+    text-align: center;
+    color: var(--white);
+}
+
+.car_card:hover {
+    background-color: #FD3B3B;
+    box-shadow: 4px 4px 10px rgba(0, 0, 0, 0.1);
+    backdrop-filter: blur(5px);
+   
+    .car_card_title, .car_card_bottom dl dd {
+        color: var(--white);
+    }
+    
+    .car_card_bottom dl dt {
+        color: rgba(255, 255, 255, .5);
+    }
+
+    .car_card_rent {
+        background-color: var(--white);
+        color: #FD3B3B;
+    }
+}
