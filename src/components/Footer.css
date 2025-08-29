@@ -1,0 +1,118 @@
+.footer {
+    margin-bottom: 56px;
+    margin-left: 50px;
+    margin-right: 50px;
+}
+
+.footer-cta {
+    padding-top: 80px;
+    padding-bottom: 80px;
+    padding-left: 729px;
+    background: url("/images/footer-cta-bg.png") no-repeat;
+    color: var(--white);
+}
+
+.footer-cta-title {
+    font-size: 56px;
+}
+
+.footer-cta-desc {
+    width: 417px;
+    margin-top: 32px;
+    font-weight: 700;
+    font-size: 24px;
+}
+
+.footer-cta-actions {
+    margin-top: 32px;
+    gap: 16px;
+}
+
+.footer-bar {
+    margin-top: 38px;
+}
+
+.footer-title {
+    font-size: 56px;
+    color: #222222;
+}
+
+.footer-desc {
+    margin-top: 16px;
+    font-weight: 500;
+    font-size: 18px;
+    color: rgba(34, 34, 34, .6);
+}
+
+.footer-fm {
+    width: 547px;
+    margin-top: 56px;
+    padding-left: 32px;
+    padding-right: 32px;
+    border: 1px solid #222222;
+    border-radius: 50px;
+
+    input {
+        display: block;
+        width: 70%;
+        padding-top: 20px;
+        padding-bottom: 20px;
+        background-color: transparent;
+        border: none;
+        outline: none;
+        font-family: "Syne", sans-serif;
+        font-weight: 500;
+        font-size: 14px;
+        line-height: 16px;
+        color: #222222;
+
+        &::placeholder {
+            color: rgba(34, 34, 34, .6);
+        }
+    }
+}
+
+.footer-memu {
+    gap: 40px;
+}
+
+.footer-bl-title {
+    margin-bottom: 19px;
+    font-size: 24px;
+    color: #222222;
+}
+
+.footer-bl-list {
+    list-style-type: none;
+
+    li {
+        margin-bottom: 12px;
+        font-weight: 500;
+        font-size: 18px;
+        line-height: 24px;
+        color: #222222;
+
+        a {
+            color: #222222;
+
+            &:hover {
+                color: #0000FF;
+            }
+        }
+
+        &:last-child {
+            margin-bottom: 0;
+        }
+    }
+}
+
+.footer-info {
+    margin-top: 36px;
+}
+
+.footer-copyright {
+    align-self: flex-end;
+    font-weight: 500;
+    font-size: 14px;
+    color: #222222;
+}
