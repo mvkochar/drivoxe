@@ -1,0 +1,221 @@
+.about-main {
+    margin-top: 56px;
+}
+
+.about-main-pic {
+    margin-top: 56px;
+}
+
+.about-journey {
+    margin-top: 100px;
+    margin-left: 50px;
+    margin-right: 50px;
+    padding-bottom: 147.96px;
+    background: url("/images/about-journey.png") no-repeat;
+    background-position-y: 200px;
+}
+
+.about-journey-pic {
+    width: fit-content;
+    align-self: start;
+    gap: 28px;
+
+    .pic-name {
+        font-weight: 600;
+        font-size: 20px;
+        text-transform: uppercase;
+        color: var(--black);
+    }
+}
+
+.about-journey .page-bl-above {
+    margin-top: 30px;
+}
+
+.about-journey .page-title {
+    margin-top: 8px;
+}
+
+.about-journey-desc {
+    width: 364px;
+    margin-top: 48px;
+    font-weight: 500;
+    font-size: 18px;
+    line-height: 24px;
+    color: rgba(34, 34, 34, .6);
+}
+
+.about-journey>div:nth-child(2) {
+    padding-left: 40px;
+}
+
+.about-values {
+    margin-top: 100px;
+}
+
+.about-values-box {
+    margin-top: 100px;
+    margin-left: 50px;
+    flex-wrap: wrap;
+    column-gap: 28px;
+    row-gap: 28px;
+}
+
+.about-values-item {
+    width: 656px;
+    height: fit-content;
+    padding: 32px;
+    background-color: #F8F8F8;
+    border-radius: 10px;
+
+    .values-item-heading {
+        gap: 32px;
+    }
+
+    .values-item-title {
+        font-size: 24px;
+        color: #222222;
+    }
+
+    .values-item-desc {
+        margin-top: 32px;
+        font-weight: 500;
+        font-size: 18px;
+        line-height: 24px;
+        color: rgba(34, 34, 34, .6);
+    }
+}
+
+.about-values-item:nth-child(2) {
+    border: 0.5px solid #FD3B3B;
+}
+
+.about-work {
+    margin-top: 100px;
+    background: url("/images/about-work-bg.png");
+    background-position-y: -38px;
+}
+
+.about-work-steps {
+    margin-top: 100px;
+    margin-left: 90.5px;
+    flex-wrap: wrap;
+
+    .steps-item {
+        gap: 32px;
+    }
+
+    .steps-item-icon {
+        width: 150px;
+        height: 150px;
+        background-color: var(--white);
+        border-radius: 50px;
+        box-shadow: 4px 4px 10px rgba(0, 0, 0, 0.1);
+        backdrop-filter: blur(5px);
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .stpes-item-title {
+        font-size: 24px;
+        color: #222222;
+    }
+
+    .steps-item-desc {
+        width: 196px;
+        margin-top: 32px;
+        font-weight: 500;
+        font-size: 18px;
+        line-height: 24px;
+        color: rgba(34, 34, 34, .6);
+    }
+
+}
+
+.about-work-steps>div:nth-child(1),
+.about-work-steps>div:nth-child(2) {
+    .steps-item-line {
+        margin-top: 48px;
+    }
+}
+
+.about-work-steps>div:nth-child(2) {
+    margin-left: 221px;
+}
+
+.about-work-steps>div:nth-child(3) {
+    margin-top: -65px;
+    margin-left: 290px;
+
+    .steps-item-line {
+        margin-bottom: 48px;
+    }
+
+    .steps-item-icon {
+        background-color: #FD3B3B;
+    }
+}
+
+.about-work-steps>div:nth-child(4) {
+    margin-top: -65px;
+    margin-left: 213px;
+
+    .steps-item-line {
+        margin-bottom: 48px;
+    }
+}
+
+.about-awards {
+    margin-top: 100px;
+    margin-left: 144px;
+    margin-right: 144px;
+}
+
+.about-awards-box {
+    width: 610px;
+    flex-wrap: wrap;
+    row-gap: 40px;
+}
+
+.about-awards-item {
+    width: 130px;
+
+    .awards-item-title {
+        margin-top: 16px;
+        font-size: 16px;
+        color: #222222;
+    }
+}
+
+.about-cta {
+    margin-top: 201px;
+    margin-bottom: 38px;
+    margin-left: 50px;
+    margin-right: 50px;
+    padding-top: 56px;
+    padding-bottom: 56px;
+    padding-left: 100px;
+    background: url('/images/about-cta-bg.png') no-repeat;
+    border-radius: 30px;
+}
+
+.about-cta-title {
+    width: 702px;
+    font-size: 56px;
+    color: var(--white);
+}
+
+.about-cta-drive {
+    display: block;
+    width: 212px;
+    margin-top: 46.1px;
+    padding-top: 10.5px;
+    padding-bottom: 10.5px;
+    background-color: #FD3B3B;
+    border-radius: 32px;
+    font-weight: 700;
+    font-size: 16px;
+    text-align: center;
+    color: var(--white);
+}

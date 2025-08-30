@@ -292,3 +292,29 @@
         margin-right: 32px
     }
 }
+
+.home-cta {
+    margin-bottom: 38px;
+    margin-left: 50px;
+    padding-top: 80px;
+    padding-bottom: 80px;
+    padding-left: 729px;
+    background: url("/images/footer-cta-bg.png") no-repeat;
+    color: var(--white);
+}
+
+.home-cta-title {
+    font-size: 56px;
+}
+
+.home-cta-desc {
+    width: 417px;
+    margin-top: 32px;
+    font-weight: 700;
+    font-size: 24px;
+}
+
+.home-cta-actions {
+    margin-top: 32px;
+    gap: 16px;
+}

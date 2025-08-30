@@ -188,10 +188,10 @@ const Home = () => {
             </div>
             <div><img src="/images/step-line3.png" alt="step-line3" /></div>
           </div>
-           <div className="d-f">
+          <div className="d-f">
             <div><img src="/images/step-line4.png" alt="step-line4" /></div>
             <div className="step-icon">
-              <img src={step4} alt="step4"/>
+              <img src={step4} alt="step4" />
             </div>
             <div>
               <h3 className="step-title">Return</h3>
@@ -200,6 +200,20 @@ const Home = () => {
               </p>
             </div>
           </div>
+        </div>
+      </section>
+      <section className="home-cta">
+        <h2 className="home-cta-title">Ready to Go?</h2>
+        <p className="home-cta-desc">
+          Book your car wherever you are  and ride with us now!
+        </p>
+        <div className="home-cta-actions d-f">
+          <a href="" className="d-b">
+            <img src="/images/app-store.png" alt="app-store" />
+          </a>
+          <a href="" className="d-b">
+            <img src="/images/google-play.png" alt="google-play" />
+          </a>
         </div>
       </section>
     </>

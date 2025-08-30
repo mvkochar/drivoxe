@@ -4,34 +4,6 @@
     margin-right: 50px;
 }
 
-.footer-cta {
-    padding-top: 80px;
-    padding-bottom: 80px;
-    padding-left: 729px;
-    background: url("/images/footer-cta-bg.png") no-repeat;
-    color: var(--white);
-}
-
-.footer-cta-title {
-    font-size: 56px;
-}
-
-.footer-cta-desc {
-    width: 417px;
-    margin-top: 32px;
-    font-weight: 700;
-    font-size: 24px;
-}
-
-.footer-cta-actions {
-    margin-top: 32px;
-    gap: 16px;
-}
-
-.footer-bar {
-    margin-top: 38px;
-}
-
 .footer-title {
     font-size: 56px;
     color: #222222;

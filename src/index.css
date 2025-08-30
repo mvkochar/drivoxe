@@ -98,3 +98,25 @@ body {
   font-size: 56px;
   color: #222222;
 }
+
+.page-breadcrumbs {
+  font-weight: 600;
+  font-size: 20px;
+  text-transform: uppercase;
+  color: #222222;
+}
+
+.page-title {
+  margin-top: 22px;
+  font-size: 65px;
+  color: #222222;
+}
+
+.page-bl-above {
+  font-weight: 600;
+  font-size: 20px;
+  text-transform: uppercase;
+  color: #222222;
+}
+
+
