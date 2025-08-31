@@ -1,5 +1,5 @@
 import { Route, Routes } from "react-router-dom"
-import { About, Home } from "../pages"
+import { About, Cars, Home } from "../pages"
 
 const Main = () => {
   return (
@@ -11,6 +11,10 @@ const Main = () => {
       <Route
         path="about"
         element={<About />}
+      />
+      <Route
+        path="cars"
+        element={<Cars />}
       />
     </Routes>
   )

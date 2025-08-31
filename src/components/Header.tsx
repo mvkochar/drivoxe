@@ -8,7 +8,7 @@ const Header = () => {
       <nav>
         <ul className="header-nav d-f">
           <li className="header-nav-item"><a href="">Service</a></li>
-          <li className="header-nav-item"><a href="">Cars</a></li>
+          <li className="header-nav-item"><Link to="/cars">Cars</Link></li>
           <li className="header-nav-item"><a href="">Pricing</a></li>
           <li className="header-nav-item"><Link to="/about">About</Link></li>
         </ul>
